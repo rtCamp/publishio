@@ -13,7 +13,6 @@ import type { GuideStep } from '../shared/GuideSteps';
 interface ClaudeImages {
 	connectorMenu: string;
 	connectorForm: string;
-	clickConnect: string;
 	consent: string;
 }
 
@@ -24,31 +23,58 @@ function getSteps( mcpUrl: string, images: ClaudeImages ): GuideStep[] {
 				<>
 					{ __( 'Go to', 'publishio' ) }{ ' ' }
 					<a
-						href="https://claude.ai/customize/connectors"
+						href="https://claude.ai/plugins"
 						target="_blank"
 						rel="noreferrer"
 						className="text-blue-600 underline hover:text-blue-800"
 					>
-						Claude › Customize › Connectors
+						Claude › Plugins
 					</a>{ ' ' }
-					{ __( 'and click on "Add Connector"', 'publishio' ) }
+					{ __( 'and click on "Add"', 'publishio' ) }
 				</>
 			),
 		},
 		{
-			content: __( 'Choose "Add Custom Connector"', 'publishio' ),
+			content: __( 'Choose "Add custom connector"', 'publishio' ),
 			image: images.connectorMenu,
-		},
-		{
-			content: __( 'In the name field, use', 'publishio' ),
-			image: images.connectorForm,
-			extra: (
-				<div className="mt-3">
-					<CopyField
-						label={ __( 'Connector name', 'publishio' ) }
-						value="Publishio — rtCamp"
-					/>
-				</div>
+			note: (
+				<details>
+					<summary className="cursor-pointer hover:text-gray-700">
+						{ __(
+							'Greyed out? Your organization’s owner has to add it.',
+							'publishio'
+						) }
+					</summary>
+					<ol className="list-decimal mt-2 mb-0 ml-0 pl-5">
+						<li className="mb-1">
+							{ __( 'An owner adds it in', 'publishio' ) }{ ' ' }
+							<a
+								href="https://claude.ai/admin-settings/connectors"
+								target="_blank"
+								rel="noreferrer"
+								className="text-blue-600 underline hover:text-blue-800"
+							>
+								Organization settings › Connectors
+							</a>{ ' ' }
+							{ __(
+								'(Add › Custom › Web) with the URL and name below.',
+								'publishio'
+							) }
+						</li>
+						<li className="mb-0">
+							{ __(
+								'Then find Publishio in Claude › Plugins › Your plugins and click on "Connect".',
+								'publishio'
+							) }
+						</li>
+					</ol>
+					<p className="mt-2 mb-0">
+						{ __(
+							'On Enterprise plans, roles that can manage Libraries can add it too.',
+							'publishio'
+						) }
+					</p>
+				</details>
 			),
 		},
 		{
@@ -64,8 +90,23 @@ function getSteps( mcpUrl: string, images: ClaudeImages ): GuideStep[] {
 		},
 		{
 			content: __(
-				'Paste it in the "Remote MCP server URL" field',
+				'Paste it in the "Server URL" field and click on "Continue"',
 				'publishio'
+			),
+		},
+		{
+			content: __(
+				'In the "Name" field, use the name below. Leave "Sign-in method" and "OAuth client" as they are.',
+				'publishio'
+			),
+			image: images.connectorForm,
+			extra: (
+				<div className="mt-3">
+					<CopyField
+						label={ __( 'Connector name', 'publishio' ) }
+						value="Publishio — rtCamp"
+					/>
+				</div>
 			),
 		},
 		{
@@ -73,17 +114,14 @@ function getSteps( mcpUrl: string, images: ClaudeImages ): GuideStep[] {
 		},
 		{
 			content: __(
-				'Choose the connector and click on "Connect"',
-				'publishio'
-			),
-			image: images.clickConnect,
-		},
-		{
-			content: __(
-				'Claude will redirect you to your website for authorization. Check the details and click "Allow"',
+				'Claude will redirect you to your website for authorization. Log in if asked, check the details and click on "Allow Access"',
 				'publishio'
 			),
 			image: images.consent,
+			note: __(
+				'Closed that page by mistake? Go to Claude › Plugins › Your plugins, find Publishio under "Not active" and click on "Connect".',
+				'publishio'
+			),
 		},
 		{
 			content: __(
@@ -99,7 +137,6 @@ export function ClaudeGuide() {
 	const images = window.publishioAdmin?.guideImages.claude ?? {
 		connectorMenu: '',
 		connectorForm: '',
-		clickConnect: '',
 		consent: '',
 	};
 	const steps = getSteps( mcpUrl, images );

@@ -11,7 +11,7 @@ import { GuideSteps } from '../shared/GuideSteps';
 import type { GuideStep } from '../shared/GuideSteps';
 
 interface OpenAIImages {
-	developerMode: string;
+	pluginMenu: string;
 	pluginForm: string;
 	signIn: string;
 	consent: string;
@@ -24,40 +24,39 @@ function getSteps( mcpUrl: string, images: OpenAIImages ): GuideStep[] {
 				<>
 					{ __( 'Go to', 'publishio' ) }{ ' ' }
 					<a
-						href="https://chatgpt.com/plugins#settings/Security"
+						href="https://chatgpt.com/plugins"
 						target="_blank"
 						rel="noreferrer"
 						className="text-blue-600 underline hover:text-blue-800"
 					>
-						ChatGPT › Settings › Security and login › Developer mode
+						ChatGPT › Plugins
 					</a>{ ' ' }
-					{ __( 'and turn on "Developer mode"', 'publishio' ) }
+					{ __( 'and click on "Add"', 'publishio' ) }
 				</>
 			),
-			image: images.developerMode,
 		},
 		{
-			content: (
-				<>
-					{ __( 'Go to', 'publishio' ) }{ ' ' }
-					<a
-						href="https://chatgpt.com/plugins#settings/Connectors?create-connector=true"
-						target="_blank"
-						rel="noreferrer"
-						className="text-blue-600 underline hover:text-blue-800"
-					>
-						ChatGPT › Settings › Plugins
-					</a>{ ' ' }
-					{ __(
-						'and click the + (add) icon to add a new plugin',
-						'publishio'
-					) }
-				</>
+			content: __( 'Choose "Add custom MCP server"', 'publishio' ),
+			image: images.pluginMenu,
+			note: (
+				<details>
+					<summary className="cursor-pointer hover:text-gray-700">
+						{ __(
+							'On a Business, Enterprise or Edu workspace?',
+							'publishio'
+						) }
+					</summary>
+					<p className="mt-2 mb-0">
+						{ __(
+							'Only workspace owners and admins can add custom MCP servers. On Enterprise and Edu, admins can let other members do it too. Ask one of them to add Publishio.',
+							'publishio'
+						) }
+					</p>
+				</details>
 			),
-			image: images.pluginForm,
 		},
 		{
-			content: __( 'In the name field, use', 'publishio' ),
+			content: __( 'In the "Name" field, use', 'publishio' ),
 			extra: (
 				<div className="mt-3">
 					<CopyField
@@ -69,7 +68,7 @@ function getSteps( mcpUrl: string, images: OpenAIImages ): GuideStep[] {
 		},
 		{
 			content: __(
-				'Paste this MCP Server URL in the "Server URL" field',
+				'Paste this MCP Server URL in the "Server URL" field. Leave "Authentication" on "OAuth".',
 				'publishio'
 			),
 			extra: (
@@ -82,21 +81,29 @@ function getSteps( mcpUrl: string, images: OpenAIImages ): GuideStep[] {
 			),
 		},
 		{
-			content: __( 'Click on "Create"', 'publishio' ),
+			content: __(
+				'Tick "I understand and want to continue" and click on "Create as a plugin"',
+				'publishio'
+			),
+			image: images.pluginForm,
 		},
 		{
 			content: __(
-				'In the popup, click "Sign in with Publishio — rtCamp"',
+				'In the dialog that opens, click on "Continue to Publishio"',
 				'publishio'
 			),
 			image: images.signIn,
 		},
 		{
 			content: __(
-				'ChatGPT will redirect you to your website for authorization. Check the details and click "Allow Access"',
+				'ChatGPT will redirect you to your website for authorization. Log in if asked, check the details and click on "Allow Access"',
 				'publishio'
 			),
 			image: images.consent,
+			note: __(
+				'Closed that page by mistake? Go to ChatGPT › Settings › Plugins, open Publishio and click on "Connect".',
+				'publishio'
+			),
 		},
 		{
 			content: __(
@@ -110,7 +117,7 @@ function getSteps( mcpUrl: string, images: OpenAIImages ): GuideStep[] {
 export function OpenAIGuide() {
 	const mcpUrl = window.publishioAdmin?.mcpServerUrl ?? '';
 	const images = window.publishioAdmin?.guideImages.openai ?? {
-		developerMode: '',
+		pluginMenu: '',
 		pluginForm: '',
 		signIn: '',
 		consent: '',

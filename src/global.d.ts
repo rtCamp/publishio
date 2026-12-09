@@ -22,11 +22,10 @@ interface Window {
 			claude: {
 				connectorMenu: string;
 				connectorForm: string;
-				clickConnect: string;
 				consent: string;
 			};
 			openai: {
-				developerMode: string;
+				pluginMenu: string;
 				pluginForm: string;
 				signIn: string;
 				consent: string;

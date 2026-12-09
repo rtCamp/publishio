@@ -1,5 +1,5 @@
 === Publishio – Build Pages & Posts with ChatGPT and Claude using MCP ===
-Contributors:      rtCamp, utsavladani, iamdanih17, aviral89, hiabhaykulkarni, justlevine, jayson31, muralig, dipankardas011
+Contributors:      rtCamp, utsavladani, iamdanih17, aviral89, hiabhaykulkarni, justlevine, jayson31, muralig, dipankardas011, aryanjasala
 Tags:              chatgpt, claude, ai, mcp, ai content
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -43,8 +43,8 @@ Connected AI assistants read the guide automatically through MCP, so editors and
 To use the skill in Claude (claude.ai):
 
 1. <a href="https://raw.githubusercontent.com/rtCamp/publishio/main/skills/publishio/SKILL.md">Download the skill file</a>
-2. Open Claude and go to Customize → Skills → Upload Skill
-3. Upload the downloaded file
+2. Open Claude and go to Plugins → Add → Upload plugin
+3. Upload the downloaded SKILL.md file
 4. Start prompting Claude to build WordPress pages using your theme's patterns
 
 == Requirements ==
@@ -147,7 +147,7 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 3. The in-chat preview of the finished draft, with tabs for how it looks in search results and when shared, and a button to open it in the editor.
 4. The finished page on your site, assembled from your patterns and styled by your active theme.
 5. The Publishio Guide page, with your MCP server URL, the AI skill download, a readiness check, and setup guides for Claude and ChatGPT.
-6. The Claude AI setup guide showing how to add a custom MCP connector in Claude's Customize > Connectors panel.
+6. The Claude AI setup guide showing how to add a custom MCP connector from Claude's Plugins page.
 7. The authorization screen, where you approve an AI app's access to your site.
 8. The Connections page listing all AI apps that have authenticated with your site, with user, connection date, and last-active details.
 9. The Status page, checking whether AI apps can connect to your site.

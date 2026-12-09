@@ -6,7 +6,7 @@ License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP:      8.2
 Requires at least: 6.9
 Tested up to:      7.1
-Stable tag:        1.5.0
+Stable tag:        1.5.1
 
 AI publishing that follows your design system. Connect ChatGPT or Claude to WordPress and build pages and posts that match your patterns and theme.
 
@@ -154,6 +154,9 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 
 == Changelog ==
 
+= 1.5.1 =
+* Update the Claude and ChatGPT setup guides for their new Plugins pages.
+
 = 1.5.0 =
 * Let the AI read and set custom fields, such as a product's price. It sees each field's type, description and allowed values, and checks every value before saving any. It can use the fields the plugin that adds them shows in the block editor, when your account can edit them, and a change to a published post still needs your OK.
 * Fix searching "any" post type, which skipped types visitors can't view, such as invoices, and found only your own posts.
@@ -221,6 +224,9 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 * AI Skill file for guided content generation.
 
 == Upgrade Notice ==
+
+= 1.5.1 =
+* Updated Claude and ChatGPT setup guides.
 
 = 1.5.0 =
 * Custom fields. The AI can now read and set custom fields, and searching "any" post type finds every type you can edit.

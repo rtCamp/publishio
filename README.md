@@ -44,8 +44,8 @@ Connected AI assistants read the guide automatically through MCP, so editors and
 **To use the skill in Claude (claude.ai):**
 
 1. Download the skill file
-2. Open Claude Web and go to **Customize → Skills → Upload Skill**
-3. Upload the downloaded file
+2. Open Claude Web and go to **Plugins → Add → Upload plugin**
+3. Upload the downloaded SKILL.md file
 4. Start prompting Claude to build WordPress pages using your theme's patterns
 
 ## 📋 Requirements
@@ -164,6 +164,7 @@ See [./docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#directory-structure) for a detai
 [@jayson31](https://github.com/jayson31)
 [@muralig-hub](https://github.com/muralig-hub)
 [@dipankardas011](https://github.com/dipankardas011)
+[@aryanjasala](https://github.com/aryanjasala)
 
 ## 📄 License
 

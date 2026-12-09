@@ -165,7 +165,6 @@ final class Menu_Loader implements Registrable {
 				'claude' => [
 					'connectorMenu' => plugins_url( 'assets/images/guide/claude/step-connector-menu.png', PUBLISHIO_FILE ),
 					'connectorForm' => plugins_url( 'assets/images/guide/claude/step-connector-form.png', PUBLISHIO_FILE ),
-					'clickConnect'  => plugins_url( 'assets/images/guide/claude/step-click-connect.png', PUBLISHIO_FILE ),
 					'consent'       => plugins_url( 'assets/images/guide/claude/step-consent.png', PUBLISHIO_FILE ),
 				],
 				'openai' => [

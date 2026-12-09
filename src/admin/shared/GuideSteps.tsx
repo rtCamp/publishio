@@ -7,6 +7,8 @@ export interface GuideStep {
 	content: ReactNode;
 	image?: string;
 	extra?: ReactNode;
+	/** Shown under the image. */
+	note?: ReactNode;
 }
 
 interface GuideStepsProps {
@@ -38,6 +40,11 @@ export function GuideSteps( { steps }: GuideStepsProps ) {
 								aria-hidden="true"
 								className="mt-3 rounded-lg border border-gray-200 shadow-sm w-full max-w-lg"
 							/>
+						) }
+						{ step.note && (
+							<div className="mt-3 text-[13px] text-gray-500 leading-relaxed">
+								{ step.note }
+							</div>
 						) }
 					</div>
 				</li>

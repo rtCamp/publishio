@@ -22,7 +22,6 @@ interface Window {
 			claude: {
 				connectorMenu: string;
 				connectorForm: string;
-				clickConnect: string;
 				consent: string;
 			};
 			openai: {

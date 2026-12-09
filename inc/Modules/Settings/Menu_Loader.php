@@ -168,10 +168,10 @@ final class Menu_Loader implements Registrable {
 					'consent'       => plugins_url( 'assets/images/guide/claude/step-consent.png', PUBLISHIO_FILE ),
 				],
 				'openai' => [
-					'developerMode' => plugins_url( 'assets/images/guide/openai/step-developer-mode.png', PUBLISHIO_FILE ),
-					'pluginForm'    => plugins_url( 'assets/images/guide/openai/step-plugin-form.png', PUBLISHIO_FILE ),
-					'signIn'        => plugins_url( 'assets/images/guide/openai/step-signin.png', PUBLISHIO_FILE ),
-					'consent'       => plugins_url( 'assets/images/guide/openai/step-consent.png', PUBLISHIO_FILE ),
+					'pluginMenu' => plugins_url( 'assets/images/guide/openai/step-plugin-menu.png', PUBLISHIO_FILE ),
+					'pluginForm' => plugins_url( 'assets/images/guide/openai/step-plugin-form.png', PUBLISHIO_FILE ),
+					'signIn'     => plugins_url( 'assets/images/guide/openai/step-signin.png', PUBLISHIO_FILE ),
+					'consent'    => plugins_url( 'assets/images/guide/openai/step-consent.png', PUBLISHIO_FILE ),
 				],
 			],
 		];

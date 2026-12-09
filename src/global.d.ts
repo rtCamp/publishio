@@ -25,7 +25,7 @@ interface Window {
 				consent: string;
 			};
 			openai: {
-				developerMode: string;
+				pluginMenu: string;
 				pluginForm: string;
 				signIn: string;
 				consent: string;

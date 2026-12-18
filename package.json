@@ -108,9 +108,7 @@
 		"qs": "^6.16.0",
 		"lighthouse": "^13.4.1",
 		"markdownlint-cli": {
-			".": "^0.49.1",
-			"js-yaml": "^5.4.1",
-			"smol-toml": "^1.9.0",
+			".": "^0.50.1",
 			"katex": "^0.18.2"
 		},
 		"@wordpress/scripts": {
@@ -121,6 +119,26 @@
 		},
 		"@stylistic/stylelint-plugin": {
 			"postcss-selector-parser": "^7.1.6"
+		},
+		"sockjs": {
+			"websocket-driver": "^0.8.3"
+		},
+		"css-what": "^8.1.0",
+		"@jest/reporters": {
+			"glob": "^14.0.6"
+		},
+		"jest-config": {
+			"glob": "^14.0.6"
+		},
+		"jest-runtime": {
+			"glob": "^14.0.6"
+		},
+		"rimraf": {
+			"glob": "^14.0.6"
+		},
+		"test-exclude": {
+			"glob": "^14.0.6",
+			"minimatch": "^11.0.8"
 		}
 	},
 	"allowScripts": {

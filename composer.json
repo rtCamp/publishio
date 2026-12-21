@@ -1,6 +1,6 @@
 {
 	"name": "rtcamp/publishio",
-	"version": "1.5.1",
+	"version": "1.5.2",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"config": {

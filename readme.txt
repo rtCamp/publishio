@@ -6,7 +6,7 @@ License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP:      8.2
 Requires at least: 6.9
 Tested up to:      7.1
-Stable tag:        1.5.1
+Stable tag:        1.5.2
 
 AI publishing that follows your design system. Connect ChatGPT or Claude to WordPress and build pages and posts that match your patterns and theme.
 
@@ -154,6 +154,9 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 
 == Changelog ==
 
+= 1.5.2 =
+* Update bundled and development dependencies, including fixes for reported npm vulnerabilities in the build tools.
+
 = 1.5.1 =
 * Update the Claude and ChatGPT setup guides for their new Plugins pages.
 
@@ -224,6 +227,9 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 * AI Skill file for guided content generation.
 
 == Upgrade Notice ==
+
+= 1.5.2 =
+* Dependency updates. No upgrade steps required.
 
 = 1.5.1 =
 * Updated Claude and ChatGPT setup guides.

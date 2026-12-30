@@ -17,7 +17,6 @@ const sources = {
 	)?.[ 1 ],
 	'readme.txt (Stable tag)':
 		read( 'readme.txt' ).match( /^Stable tag:\s*(\S+)/m )?.[ 1 ],
-	'composer.json (version)': JSON.parse( read( 'composer.json' ) ).version,
 };
 
 const ref =

@@ -30,7 +30,8 @@ class Guide_Page extends Abstract_Admin_Page {
 			__( 'Publishio', 'publishio' ),
 			Authorize::CAPABILITY, // phpcs:ignore WordPress.WP.Capabilities.Undetermined
 			self::SLUG,
-			[ $this, 'render' ]
+			[ $this, 'render' ],
+			'none'
 		);
 
 		add_submenu_page(

@@ -487,7 +487,6 @@ To ship a version:
 1. Bump the version in all places, then run `npm run version:check`:
    - [`publishio.php`](../publishio.php) — `Version:` header and the `PUBLISHIO_VERSION` constant.
    - [`readme.txt`](../readme.txt) — `Stable tag:`.
-   - [`composer.json`](../composer.json) — `version`. Then run `composer update --lock` to refresh the hash in `composer.lock`.
 2. Update the `== Changelog ==` and `== Upgrade Notice ==` sections in [`readme.txt`](../readme.txt).
 3. Commit and merge to `main`.
 4. Tag and push using a bare `X.Y.Z` version (no `v` prefix), e.g.:
@@ -499,7 +498,7 @@ To ship a version:
 
 Pushing a bare `X.Y.Z` tag runs [`.github/workflows/release.yml`](../.github/workflows/release.yml): it builds the plugin, creates the GitHub Release with the zip attached, and deploys to WordPress.org via SVN. Notes:
 
-- The version comes from the tag name only. CI fails if `publishio.php`, `readme.txt` and `composer.json` disagree (step 1).
+- The version comes from the tag name only. CI fails if `publishio.php` and `readme.txt` disagree (step 1).
 - The tag must point to a commit on `main`, or `validate` fails the release.
 - `v`-prefixed (`v0.3.0`) and pre-release (`0.3.0-beta`) tags do not trigger the workflow.
 - WordPress.org listing assets (banner, icon, screenshots) deploy to SVN `/assets` from [`.wordpress-org`](../.wordpress-org), not the plugin zip.

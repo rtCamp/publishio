@@ -5,8 +5,8 @@ License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP:      8.2
 Requires at least: 6.9
-Tested up to:      7.1
-Stable tag:        1.5.2
+Tested up to:      7.2
+Stable tag:        1.5.3
 
 AI publishing that follows your design system. Connect ChatGPT or Claude to WordPress and build pages and posts that match your patterns and theme.
 
@@ -153,6 +153,10 @@ The source code is available on <a href="https://github.com/rtCamp/publishio">Gi
 9. The Status page, checking whether AI apps can connect to your site.
 
 == Changelog ==
+
+= 1.5.3 =
+* Fix the Publishio logo in the admin menu on WordPress 7.2, where a gear icon covered it.
+* Tested up to WordPress 7.2.
 
 = 1.5.2 =
 * Update bundled and development dependencies, including fixes for reported npm vulnerabilities in the build tools.
